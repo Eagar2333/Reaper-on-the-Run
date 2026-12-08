@@ -1,0 +1,31 @@
+# Python virtual environment
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Node.js 依赖
+node_modules/
+
+# 前端构建产物 (可通过 npm run build 重新生成)
+Web_Vue/reaper_01/dist/
+NCD_GUIDE/ncd_guide_01/dist/
+
+# Chroma 向量数据库 (RAG系统必需，保留在git中)
+# Server/chroma_langchain_db/
+
+# 运行日志 (开发测试产生)
+Server/1_Server/logs01/
+Server/1_Server/logs02/
+
+# API 密钥 (绝对不能提交!)
+API_KEYS.txt
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db

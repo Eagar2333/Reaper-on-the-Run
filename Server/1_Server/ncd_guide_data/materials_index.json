@@ -1,0 +1,20 @@
+[
+  { "id": "01_NCDs", "title": "章节1: 非传染性疾病" },
+  { "id": "02_cardiovascular_disease", "title": "章节2: 心血管疾病" },
+  { "id": "03_cancer", "title": "章节3: 癌症" },
+  { "id": "04_chronic_respiratory_diseases", "title": "章节4: 慢性呼吸系统疾病" },
+  { "id": "05_COPD", "title": "章节5: 慢性阻塞性肺病" },
+  { "id": "06_asthma", "title": "章节6: 哮喘" },
+  { "id": "07_diabetes", "title": "章节7: 糖尿病" },
+  { "id": "08_healthy_diet", "title": "章节8: 健康饮食" },
+  { "id": "09_physical_activity", "title": "章节9: 身体活动" },
+  { "id": "10_tobacco", "title": "章节10: 烟草" },
+  { "id": "11_alcohol", "title": "章节11: 酒精" },
+  { "id": "12_household_air_pollution", "title": "章节12: 家庭空气污染" },
+  { "id": "13_outdoor_air_pollution", "title": "章节13: 室外空气质量和健康" },
+  { "id": "14_hypertension", "title": "章节14: 高血压" },
+  { "id": "15_hyperglycemia", "title": "章节15: 高血糖" },
+  { "id": "16_hyperlipidemia", "title": "章节16: 高脂血症" },
+  { "id": "17_obesity", "title": "章节17: 肥胖和超重" },
+  { "id": "18_mental_health", "title": "章节18: 精神卫生" }
+]

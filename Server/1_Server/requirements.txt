@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+langchain-openai
+langchain-core
+langchain-chroma
+langgraph
+chromadb
+dashscope
+openai
+pydantic
+typing_extensions
